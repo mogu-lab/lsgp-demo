@@ -1,0 +1,16 @@
+# The package
+jax>=0.10
+numpyro>=0.21
+equinox>=0.13
+optax>=0.2.8
+chex>=0.1.90
+cloudpickle
+tqdm
+numpy>=2.0
+pandas>=2.0
+scipy
+scikit-learn
+
+# The notebook
+matplotlib
+jupyter

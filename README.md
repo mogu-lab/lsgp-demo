@@ -1,38 +1,18 @@
 # Latent Similarity Gaussian Processes
 
-**Paper:** Latent Similarity Gaussian Processes: A Theory-Grounded Approach to Personalized Suicide-Risk Forecasting for Clinical Decision-Support
+**Paper.** [Latent Similarity Gaussian Processes: A Theory-Grounded Approach to Personalized Suicide-Risk Forecasting for Clinical Decision-Support](https://arxiv.org/abs/2610.06355)
 
-**Authors:** [Yaniv Yacoby](https://yanivyacoby.github.io/), Weiwei Pan, Hope Neveux, Taylor C. McGuire, Franchesca Castro-Ramirez, Anushka R. Patel, Matthew K. Nock
+**Authors.** [Yaniv Yacoby](https://yanivyacoby.github.io/), Weiwei Pan, Hope Neveux, Taylor C. McGuire, Franchesca Castro-Ramirez, Anushka R. Patel, Matthew K. Nock
 
-**Abstract:** Forecasting suicide attempts is challenging due to low base rates and the heterogeneity of pathways to risk. We present Latent Similarity Gaussian Processes (LSGPs), which embed patients in a continuous latent space to jointly model inter-patient similarity and forecast risk. By selectively drawing information from latent neighbors, LSGPs better capture individualized risk trajectories, generalizing nomothetic (pooled) and idiographic (per-patient) frameworks and, as a model class, hierarchical (mixed-effects) models. Our contributions are: (1) an identifiable two-channel Similarity Kernel; (2) proof that, under stated conditions, factorized (mean-field) variational inference penalizes personalization by a coupling gap that vanishes only at the nomothetic model, along with a fix; and (3) results on intensive longitudinal data of affect and suicidal thoughts and behaviors, demonstrating that LSGPs outperform nomothetic, idiographic, and hierarchical baselines in next-week risk forecasting, with the largest gains in forecasting first-occurrence suicide-related events.
+**Abstract.** Forecasting suicide attempts is challenging due to low base rates and the heterogeneity of pathways to risk. We present Latent Similarity Gaussian Processes (LSGPs), which embed patients in a continuous latent space to jointly model inter-patient similarity and forecast risk. By selectively drawing information from latent neighbors, LSGPs better capture individualized risk trajectories, generalizing nomothetic (pooled) and idiographic (per-patient) frameworks and, as a model class, hierarchical (mixed-effects) models. Our contributions are: (1) an identifiable two-channel Similarity Kernel; (2) proof that, under stated conditions, factorized (mean-field) variational inference penalizes personalization by a coupling gap that vanishes only at the nomothetic model, along with a fix; and (3) results on intensive longitudinal data of affect and suicidal thoughts and behaviors, demonstrating that LSGPs outperform nomothetic, idiographic, and hierarchical baselines in next-week risk forecasting, with the largest gains in forecasting first-occurrence suicide-related events.
 
 ## About this repository
 
 This repository contains the implementation of LSGPs used in the paper and a notebook working through the paper's low-prevalence synthetic experiment.
 
-
-## Contents
-
-```
-lsgp/                         the LSGP package
-  sparse_polya_gamma_model.py   the Pólya-Gamma LSGPs: structured q(U|Z) and factorized q(U)
-  sparse_variational_model.py   the sparse variational LSGP
-  model.py                      the shared base class: fitting, prediction, learned similarity
-  kernels.py                    input kernels K^x and patient-similarity kernels K^z
-  variational_family.py         code posteriors q(z) and, for the sparse variational model, q(U|Z)
-  set_encoder.py                the DeepSet encoder behind the amortized posteriors
-  inducing_points.py            inducing points
-  mean_function.py              GP prior means
-  svi.py                        the optimization loop (NumPyro SVI with a NaN retry)
-hemisphere.py                 the synthetic "Hemisphere" cohorts and their blocked-temporal split
-metrics.py                    per-patient AP, log-likelihood, collapse (MODS), similarity recovery
-example.ipynb                 the example notebook
-hemisphere_experiment.py      the paper's full low-prevalence experiment (360 fits)
-```
-
 ## Installation
 
-Create a virtual environment and install the requirements into it:
+Create a virtual environment and install the requirements into it: for example,
 
 ```bash
 python -m venv .venv

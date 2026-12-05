@@ -1,11 +1,10 @@
 # Latent Similarity Gaussian Processes
 
-Code accompanying the paper:
+**Paper:** Latent Similarity Gaussian Processes: A Theory-Grounded Approach to Personalized Suicide-Risk Forecasting for Clinical Decision-Support
 
-**Latent Similarity Gaussian Processes: A Theory-Grounded Approach to Personalized Suicide-Risk Forecasting for Clinical Decision-Support**<br>
-[Yaniv Yacoby](https://yanivyacoby.github.io/), Weiwei Pan, Hope Neveux, Taylor C. McGuire, Franchesca Castro-Ramirez, Anushka R. Patel, Matthew K. Nock
+**Authors:** [Yaniv Yacoby](https://yanivyacoby.github.io/), Weiwei Pan, Hope Neveux, Taylor C. McGuire, Franchesca Castro-Ramirez, Anushka R. Patel, Matthew K. Nock
 
-> **Abstract.** Forecasting suicide attempts is challenging due to low base rates and the heterogeneity of pathways to risk. We present Latent Similarity Gaussian Processes (LSGPs), which embed patients in a continuous latent space to jointly model inter-patient similarity and forecast risk. By selectively drawing information from latent neighbors, LSGPs better capture individualized risk trajectories, generalizing nomothetic (pooled) and idiographic (per-patient) frameworks and, as a model class, hierarchical (mixed-effects) models. Our contributions are: (1) an identifiable two-channel Similarity Kernel; (2) proof that, under stated conditions, factorized (mean-field) variational inference penalizes personalization by a coupling gap that vanishes only at the nomothetic model, along with a fix; and (3) results on intensive longitudinal data of affect and suicidal thoughts and behaviors, demonstrating that LSGPs outperform nomothetic, idiographic, and hierarchical baselines in next-week risk forecasting, with the largest gains in forecasting first-occurrence suicide-related events.
+**Abstract:** Forecasting suicide attempts is challenging due to low base rates and the heterogeneity of pathways to risk. We present Latent Similarity Gaussian Processes (LSGPs), which embed patients in a continuous latent space to jointly model inter-patient similarity and forecast risk. By selectively drawing information from latent neighbors, LSGPs better capture individualized risk trajectories, generalizing nomothetic (pooled) and idiographic (per-patient) frameworks and, as a model class, hierarchical (mixed-effects) models. Our contributions are: (1) an identifiable two-channel Similarity Kernel; (2) proof that, under stated conditions, factorized (mean-field) variational inference penalizes personalization by a coupling gap that vanishes only at the nomothetic model, along with a fix; and (3) results on intensive longitudinal data of affect and suicidal thoughts and behaviors, demonstrating that LSGPs outperform nomothetic, idiographic, and hierarchical baselines in next-week risk forecasting, with the largest gains in forecasting first-occurrence suicide-related events.
 
 ## About this repository
 
